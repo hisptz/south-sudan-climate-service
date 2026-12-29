@@ -8,4 +8,4 @@ install: ## Install dependencies with uv
 
 run: ## Start the API with uvicorn
 	set -a && . ./.env && set +a && \
-		uv run uvicorn open_climate_service.main:app --port 8000
+		uv run uvicorn open_geo_service.main:service --port 8000
